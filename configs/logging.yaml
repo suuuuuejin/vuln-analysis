@@ -1,0 +1,5 @@
+root:
+  level: DEBUG
+handlers:
+  console:
+    class: logging.StreamHandler

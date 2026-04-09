@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: benchmark-api
+spec:
+  template:
+    spec:
+      containers:
+        - name: api
+          image: benchmark:latest
+          securityContext:
+            privileged: true
+          env:
+            - name: AWS_SECRET_ACCESS_KEY
+              value: hardcoded-k8s-secret

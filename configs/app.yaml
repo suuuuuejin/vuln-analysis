@@ -1,0 +1,4 @@
+app_name: benchmark-suite
+environment: development
+allow_debug_toolbar: true
+session_timeout_seconds: 86400

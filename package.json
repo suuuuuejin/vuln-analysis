@@ -1,0 +1,15 @@
+{
+  "name": "vuln-analysis-benchmark",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start:web": "node web/server.js",
+    "start:api": "python3 api/app.py",
+    "test": "echo test-suite-placeholder"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "lodash": "4.17.15",
+    "axios": "1.6.0"
+  }
+}
